@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Response>
-  <Say language="es-MX" voice="Andres-Generative">Alerta crítica. Hay un producto con indisponibilidad prolongada. Revisa el servicio.</Say>
+  <Pause length="2"/>
+  <Say language="es-MX">Alerta crítica del sistema de monitoreo.</Say>
+  <Pause length="1"/>
+  <Say language="es-MX" loop="3">Un producto presenta indisponibilidad prolongada. Por favor revisar el correo de alertas.</Say>
 </Response>
